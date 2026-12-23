@@ -1,0 +1,18 @@
+Họ tên Nguyễn Hoàng Minh Phúc
+Mã sinh viên B26DTCN154
+Lớp CNTT2
+Mã đề A
+
+Câu 1
+- Vì tại đường dẫn href="style.css" chưa phải là đường dẫn tương đối sửa lại sẽ thành "href="css/style.css". Nếu chỉ đổi trong elements của trang web thì sẽ không bị thay đổi hoàn toàn vì khi mình vào trang web của người khác thì mình chỉ là máy khách không phải là máy chủ. Muốn lưu lâu dài thì phải sửa trong máy chủ
+Câu 2
+  <form action="/tim" method="get">
+    <label for="q>Từ khóa</label>
+    <input id="q" value="anh pho">
+    <input type="radio" name="buoi" value="sang" checked>
+    <input type="checkbox" name="tang" value="1">
+    <button>Tìm</button>
+  </form>
+- Ô đánh dấu không có dữ liệu vì sau thẻ input chưa có label để chứa thông tin của ô đánh dấu
+Câu 3
+- Chữ A có màu teal còn chữ B có màu purple vì khi chuyển sang tệp CSS là chỉnh màu của giao diện của cả tệp HTML cho từng thẻ. Em sẽ đổi .note { color: navy; }
